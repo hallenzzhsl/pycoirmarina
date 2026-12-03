@@ -29,16 +29,36 @@ void square_value() {
     (void)square;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
 extern "C" int verdant_kite();
-extern "C" void vivid_boulder();
-extern "C" void placid_compass();
+extern "C" void eager_meadow();
+extern "C" void sable_spruce();
+extern "C" void clever_harbor();
 
 int main() {
     leading_zeros();
     factorial_sum();
     sum_odds();
     square_value();
-    vivid_boulder();
-    placid_compass();
+    swap_values();
+    geometric_sum();
+    eager_meadow();
+    sable_spruce();
+    clever_harbor();
     return verdant_kite();
 }
