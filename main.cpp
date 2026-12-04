@@ -1,20 +1,6 @@
 #include <string>
 #include <vector>
 
-void leading_zeros() {
-    unsigned int n = 0b000101u;
-    int zeros = 0;
-    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
-    (void)zeros;
-}
-
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void sum_odds() {
     int acc = 0;
     for (int i = 1; i <= 10; ++i) {
@@ -46,19 +32,17 @@ void geometric_sum() {
 }
 
 extern "C" int verdant_kite();
-extern "C" void eager_meadow();
-extern "C" void sable_spruce();
-extern "C" void clever_harbor();
+extern "C" void bright_ripple();
+extern "C" void sable_prism();
+extern "C" void hidden_fjord();
 
 int main() {
-    leading_zeros();
-    factorial_sum();
     sum_odds();
     square_value();
     swap_values();
     geometric_sum();
-    eager_meadow();
-    sable_spruce();
-    clever_harbor();
+    bright_ripple();
+    sable_prism();
+    hidden_fjord();
     return verdant_kite();
 }
